@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="pt-BR" class="">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>55 Burger · Hamburgueria artesanal em Limeira</title>
+  <meta name="description" content="Hambúrguer artesanal, chopp gelado e sobremesas exclusivas em Limeira/SP. Das 18h30 à meia-noite. Peça pelo WhatsApp (19) 98309-3800.">
+  <meta name="theme-color" content="#0D0B09">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <meta property="og:title" content="55 Burger · Hamburgueria artesanal em Limeira">
+  <meta property="og:image" content="/img/burger-bacon.webp">
+  <!-- primeira pintura: o fundo já na cor certa e o hero no lugar, com a névoa da foto. A folha do site vem em <link>
+       (segura a pintura até chegar), nunca pelo JS. O que entra por marco só se esconde com o JS no ar (classe .js);
+       se ele não subir em 4 s, a trava cai e a página aparece inteira.
+       ?tema= pele (padrão), rosa, oliva, noite -->
+  <script>
+    (function () {
+      var d = document.documentElement, q = new URLSearchParams(location.search);
+      d.classList.add('js');
+      var tema = q.get('tema');
+      if (tema && /^(rosa|oliva|noite)$/.test(tema)) d.dataset.tema = tema;
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('reduzido');
+      if (matchMedia('(hover: none)').matches) d.classList.add('toque');
+      setTimeout(function () { if (!window.__tonaViva) d.classList.remove('js'); }, 4000);
+    })();
+  </script>
+  <style>html{color:#eef2f1;background:#0d0b09}body{margin:0}html:not(.assentou) *,html:not(.assentou) :before,html:not(.assentou) :after{transition:none!important}</style>
+  <!-- as duas fontes da primeira tela chegam junto com a folha, para a marca não piscar em outra letra -->
+  <link rel="preload" href="/fonts/marca-900.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="/assets/index-Deb82HYQ.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-DgIirxjo.css">
+</head>
+<body>
+  <a class="pular" href="#manifesto">Pular para o conteúdo</a>
+
+  <header class="topo" data-topo>
+  <div class="topo__barra">
+    <a class="topo__marca" href="#inicio" aria-label="55 Burger, início"><img class="logo-app logo-55" src="/img/logo.png" alt="55 Burger" width="272" height="400" decoding="async">
+</a>
+    <nav class="topo__menu so-desk" aria-label="Seções">
+      <a class="topo__link" href="#cardapio"><span>Cardápio</span></a>
+      <a class="topo__link" href="#espaco"><span>O espaço</span></a>
+      <a class="topo__link" href="#duvidas"><span>Horário e endereço</span></a>
+    </nav>
+    <a class="botao botao--p topo__cta" href="https://wa.me/5519983093800" data-zap="Olá! Quero fazer um pedido.">
+      <span>Pedir<span class="so-desk"> no WhatsApp</span></span>
+      <span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    </a>
+    <button class="topo__abre so-cel" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir o menu">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="menu so-cel" id="menu" hidden>
+  <nav class="menu__lista" aria-label="Seções">
+    <a class="menu__link" href="#cardapio">Cardápio</a>
+    <a class="menu__link" href="#espaco">O espaço</a>
+    <a class="menu__link" href="#duvidas">Horário e endereço</a>
+    <a class="menu__link" href="https://cardapio.gplus.com.br/55burgerhamburgueria" target="_blank" rel="noopener">Cardápio online</a>
+    <a class="menu__link marca-letra" href="https://wa.me/5519983093800" data-zap="Olá! Quero fazer um pedido.">pedir agora</a>
+  </nav>
+</div>
+
+
+  <main>
+    <section class="hero" id="inicio" data-cena>
+  <div class="hero__painel">
+    <div class="hero__nome marca-letra" aria-hidden="true">
+      <span class="hero__metade hero__metade--a"><span class="hero__letras">bur</span><span class="hero__assina marca-fina">limeira · sp</span></span>
+      <span class="hero__metade hero__metade--b"><span class="hero__letras">ger</span></span>
+    </div>
+    <img class="hero__foto" src="/img/hero.webp" srcset="/img/hero-960.webp 960w, /img/hero.webp 1153w" sizes="(max-width: 899px) 120vw, 60vw" width="1153" height="1169" alt="Hambúrguer da 55 Burger com bacon crocante e cheddar escorrendo" fetchpriority="high" decoding="async">
+    <div class="hero__nevoa" aria-hidden="true"></div>
+
+    <h1 class="hero__h1" data-hero="h1">Hambúrguer artesanal e chopp gelado em&nbsp;Limeira.</h1>
+
+    <div class="hero__pe">
+      <p class="hero__p" data-hero="sobe">Lanches artesanais e sobremesas exclusivas, das 18h30 à meia-noite. Peça pelo WhatsApp ou venha pra 55.</p>
+      <div class="hero__acoes" data-hero="sobe">
+        <a class="botao" href="https://wa.me/5519983093800" data-zap="Olá! Quero fazer um pedido.">
+          <span>Pedir no WhatsApp</span>
+          <span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+        <a class="fio-link hero__link" href="https://cardapio.gplus.com.br/55burgerhamburgueria" target="_blank" rel="noopener">Ver o cardápio</a>
+      </div>
+      <p class="hero__prova pequeno" data-hero="sobe"><span>Rua Professor Ruy Corte Brilho, 819</span> <span class="hero__nota">· <strong>Chácaras Antonieta</strong></span></p>
+    </div>
+
+    <a class="hero__card" href="#cardapio" data-hero="card" aria-label="Combo da 55 Burger: burgers, fritas e porções na caixa. Ver o cardápio">
+      <span class="hero__card-foto"><img src="/img/combo-440.webp" alt="" width="440" height="782" loading="eager" decoding="async"></span>
+      <span class="hero__card-txt">
+        <span class="hero__card-tags"><span class="etiqueta">Combo</span><span class="etiqueta">Pra dividir</span></span>
+        <span class="hero__card-nome">Combo na caixa</span>
+        <span class="hero__card-meta">Burgers, fritas e porções</span>
+      </span>
+      <span class="mais" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M7 1.5v11M1.5 7h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+    </a>
+  </div>
+</section>
+
+
+    <section class="secao manifesto" id="manifesto">
+  <div class="manifesto__fundo marca-letra" aria-hidden="true" data-desliza="-1"><span>artesanal</span></div>
+  <div class="miolo">
+    <p class="manifesto__frase" data-palavras>
+      Pão macio, carne na chapa e queijo derretendo
+      <span class="chip" data-chip><img src="/img/burger-vinagrete-440.webp" alt="" width="440" height="782" loading="lazy" decoding="async"></span>
+      do jeito que tem que ser. Chopp gelado,
+      <span class="chip" data-chip><img src="/img/chopp-440.webp" alt="" width="440" height="587" loading="lazy" decoding="async"></span>
+      sobremesas da casa e a mesa
+      <span class="chip" data-chip><img src="/img/mesa-440.webp" alt="" width="440" height="781" loading="lazy" decoding="async"></span>
+      <span class="marca-letra manifesto__marca">cheia de amigos.</span>
+    </p>
+    <ul class="manifesto__pe">
+      <li data-entra><strong>Lanches artesanais</strong><span>Feitos na hora, com carne suculenta, bacon crocante e muito queijo.</span></li>
+      <li data-entra><strong>Sobremesas exclusivas</strong><span>Doces da casa e milkshake com calda para fechar a noite.</span></li>
+      <li data-entra><strong>Pedido sem fila</strong><span>Peça pelo WhatsApp ou pelo cardápio online e retire ou receba.</span></li>
+    </ul>
+  </div>
+</section>
+
+
+    <section class="secao tratamentos" id="cardapio">
+  <div class="miolo">
+    <header class="cab">
+      <h2 class="titulo" data-palavras>O que sai da <span class="marca-letra">chapa da 55.</span></h2>
+      <p class="corpo" data-entra>Escolha uma parte do cardápio. Os preços e as novidades da semana estão no cardápio online.</p>
+    </header>
+    <div class="trat">
+      <div class="trat__cards" role="tablist" aria-label="Partes do cardápio">
+        <button class="trat__card foto is-ativo" type="button" role="tab" id="aba-burgers" aria-selected="true" aria-controls="painel-burgers" tabindex="0" style="--foco: 50% 45%">
+          <img src="/img/burger-alto.webp" srcset="/img/burger-alto-440.webp 440w, /img/burger-alto.webp 1200w" sizes="(max-width: 899px) 60vw, 330px" alt="Hambúrguer alto com dois blends, cheddar e cebola caramelizada" loading="lazy" decoding="async">
+          <span class="foto__sobre trat__rotulo">
+            <span class="trat__area marca-letra" data-vidro="14 150">burgers</span>
+            <span class="trat__conta">artesanais</span>
+          </span>
+        </button>
+        <button class="trat__card foto" type="button" role="tab" id="aba-porcoes" aria-selected="false" aria-controls="painel-porcoes" tabindex="-1" style="--foco: 50% 45%">
+          <img src="/img/combo.webp" srcset="/img/combo-440.webp 440w, /img/combo.webp 1200w" sizes="(max-width: 899px) 60vw, 330px" alt="Caixa de combo com dois burgers, fritas, onion rings e bolinhos" loading="lazy" decoding="async">
+          <span class="foto__sobre trat__rotulo">
+            <span class="trat__area marca-letra" data-vidro="14 150">porções</span>
+            <span class="trat__conta">e combos</span>
+          </span>
+        </button>
+        <button class="trat__card foto" type="button" role="tab" id="aba-bebidas" aria-selected="false" aria-controls="painel-bebidas" tabindex="-1" style="--foco: 50% 45%">
+          <img src="/img/milkshake.webp" srcset="/img/milkshake-440.webp 440w, /img/milkshake.webp 1200w" sizes="(max-width: 899px) 60vw, 330px" alt="Milkshake com chantilly e calda de chocolate" loading="lazy" decoding="async">
+          <span class="foto__sobre trat__rotulo">
+            <span class="trat__area marca-letra" data-vidro="14 150">bebidas</span>
+            <span class="trat__conta">e doces</span>
+          </span>
+        </button>
+      </div>
+      <div class="trat__lista" data-entra>
+        <div class="trat__paineis">
+        <div class="trat__painel is-ativo" role="tabpanel" id="painel-burgers" aria-labelledby="aba-burgers">
+          <ul class="trat__itens">
+          <li><a class="trat__linha" href="https://cardapio.gplus.com.br/55burgerhamburgueria" target="_blank" rel="noopener"><span class="trat__nome">Bacon e cheddar</span><span class="trat__meta">bacon crocante</span><span class="trat__preco">ver</span><span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li>
+          <li><a class="trat__linha" href="https://cardapio.gplus.com.br/55burgerhamburgueria" target="_blank" rel="noopener"><span class="trat__nome">Blend duplo</span><span class="trat__meta">dois andares de carne</span><span class="trat__preco">ver</span><span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li>
+          <li><a class="trat__linha" href="https://cardapio.gplus.com.br/55burgerhamburgueria" target="_blank" rel="noopener"><span class="trat__nome">Vinagrete e queijo</span><span class="trat__meta">fresco e derretido</span><span class="trat__preco">ver</span><span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li>
+          <li><a class="trat__linha" href="https://cardapio.gplus.com.br/55burgerhamburgueria" target="_blank" rel="noopener"><span class="trat__nome">Salada</span><span class="trat__meta">alface e tomate</span><span class="trat__preco">ver</span><span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li>
+          </ul>
+        </div>
+        <div class="trat__painel" role="tabpanel" id="painel-porcoes" aria-labelledby="aba-porcoes">
+          <ul class="trat__itens">
+          <li><a class="trat__linha" href="https://cardapio.gplus.com.br/55burgerhamburgueria" target="_blank" rel="noopener"><span class="trat__nome">Combo na caixa</span><span class="trat__meta">pra dividir</span><span class="trat__preco">ver</span><span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li>
+          <li><a class="trat__linha" href="https://cardapio.gplus.com.br/55burgerhamburgueria" target="_blank" rel="noopener"><span class="trat__nome">Batata frita</span><span class="trat__meta">sequinha</span><span class="trat__preco">ver</span><span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li>
+          <li><a class="trat__linha" href="https://cardapio.gplus.com.br/55burgerhamburgueria" target="_blank" rel="noopener"><span class="trat__nome">Onion rings</span><span class="trat__meta">crocantes</span><span class="trat__preco">ver</span><span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li>
+          <li><a class="trat__linha" href="https://cardapio.gplus.com.br/55burgerhamburgueria" target="_blank" rel="noopener"><span class="trat__nome">Bolinhos</span><span class="trat__meta">porção da casa</span><span class="trat__preco">ver</span><span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li>
+          </ul>
+        </div>
+        <div class="trat__painel" role="tabpanel" id="painel-bebidas" aria-labelledby="aba-bebidas">
+          <ul class="trat__itens">
+          <li><a class="trat__linha" href="https://cardapio.gplus.com.br/55burgerhamburgueria" target="_blank" rel="noopener"><span class="trat__nome">Chopp</span><span class="trat__meta">no copo da 55</span><span class="trat__preco">ver</span><span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li>
+          <li><a class="trat__linha" href="https://cardapio.gplus.com.br/55burgerhamburgueria" target="_blank" rel="noopener"><span class="trat__nome">Caipirinhas</span><span class="trat__meta">de frutas</span><span class="trat__preco">ver</span><span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li>
+          <li><a class="trat__linha" href="https://cardapio.gplus.com.br/55burgerhamburgueria" target="_blank" rel="noopener"><span class="trat__nome">Milkshake</span><span class="trat__meta">com calda</span><span class="trat__preco">ver</span><span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li>
+          <li><a class="trat__linha" href="https://cardapio.gplus.com.br/55burgerhamburgueria" target="_blank" rel="noopener"><span class="trat__nome">Sobremesas</span><span class="trat__meta">exclusivas da casa</span><span class="trat__preco">ver</span><span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li>
+          </ul>
+        </div>
+        </div>
+        <div class="trat__rodape">
+          <p class="pequeno">Preços, adicionais e promoções do dia ficam no cardápio online.</p>
+          <a class="botao botao--p" href="https://cardapio.gplus.com.br/55burgerhamburgueria" target="_blank" rel="noopener"><span>Abrir o cardápio</span><span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <section class="madura" id="espaco" data-cena>
+  <div class="madura__painel foto" style="--foco: 50% 42%">
+    <img src="/img/chopp.webp" srcset="/img/chopp-440.webp 440w, /img/chopp.webp 1200w" sizes="100vw" alt="Caneca de chopp gelado com a logo da 55 Burger no balcão" width="1200" height="1600" loading="lazy" decoding="async">
+    <div class="foto__sobre madura__sobre">
+      <p class="madura__num marca-letra" aria-hidden="true" data-entra>a casa</p>
+      <div class="madura__txt">
+        <h2 class="madura__titulo" data-palavras>Um lugar pra reunir a turma.</h2>
+        <p class="madura__p" data-entra>Salão amplo, chopp gelado e reservas para aniversários e confraternizações. Chame no WhatsApp com a data e o número de pessoas.</p>
+        <a class="botao botao--claro" href="https://wa.me/5519983093800" data-zap="Olá! Quero reservar uma mesa." data-entra><span>Reservar pelo WhatsApp</span><span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <section class="secao duvidas" id="duvidas">
+  <div class="miolo duvidas__miolo">
+    <header class="duvidas__cab">
+      <h2 class="titulo" data-palavras>Antes de <span class="marca-letra">vir.</span></h2>
+      <p class="corpo" data-entra>Horário, endereço e como pedir. Ficou alguma dúvida? Chame a gente no WhatsApp.</p>
+      <a class="fio-link duvidas__link" href="https://wa.me/5519983093800" data-zap="Olá! Tenho uma dúvida." data-entra>Falar no WhatsApp</a>
+    </header>
+    <div class="duvidas__lista">
+      <div class="duvida" data-entra>
+        <h3><button class="duvida__p" type="button" aria-expanded="false" aria-controls="resp-0" id="perg-0"><span>Qual é o horário?</span><span class="mais" aria-hidden="true"></span></button></h3>
+        <div class="duvida__r" id="resp-0" role="region" aria-labelledby="perg-0"><div><p>Das 18h30 à meia-noite.</p></div></div>
+      </div>
+      <div class="duvida" data-entra>
+        <h3><button class="duvida__p" type="button" aria-expanded="false" aria-controls="resp-1" id="perg-1"><span>Onde fica a 55 Burger?</span><span class="mais" aria-hidden="true"></span></button></h3>
+        <div class="duvida__r" id="resp-1" role="region" aria-labelledby="perg-1"><div><p>Rua Professor Ruy Corte Brilho, 819, Chácaras Antonieta, Limeira/SP, CEP 13484-507.</p></div></div>
+      </div>
+      <div class="duvida" data-entra>
+        <h3><button class="duvida__p" type="button" aria-expanded="false" aria-controls="resp-2" id="perg-2"><span>Como faço o pedido?</span><span class="mais" aria-hidden="true"></span></button></h3>
+        <div class="duvida__r" id="resp-2" role="region" aria-labelledby="perg-2"><div><p>Pelo WhatsApp (19) 98309-3800 ou pelo cardápio online, onde estão os preços e as promoções do dia.</p></div></div>
+      </div>
+      <div class="duvida" data-entra>
+        <h3><button class="duvida__p" type="button" aria-expanded="false" aria-controls="resp-3" id="perg-3"><span>Dá para reservar mesa para aniversário?</span><span class="mais" aria-hidden="true"></span></button></h3>
+        <div class="duvida__r" id="resp-3" role="region" aria-labelledby="perg-3"><div><p>Dá sim. Chame no WhatsApp com a data, o horário e o número de pessoas.</p></div></div>
+      </div>
+      <div class="duvida" data-entra>
+        <h3><button class="duvida__p" type="button" aria-expanded="false" aria-controls="resp-4" id="perg-4"><span>Onde vejo as novidades?</span><span class="mais" aria-hidden="true"></span></button></h3>
+        <div class="duvida__r" id="resp-4" role="region" aria-labelledby="perg-4"><div><p>No Instagram <a class="fio-link" href="https://www.instagram.com/55hamburger/" target="_blank" rel="noopener">@55hamburger</a>: lançamentos, promoções e a agenda da casa.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <section class="agendar" id="pedir" data-fecho data-cena>
+  <div class="agendar__alto" aria-hidden="true">
+    <div class="agendar__nome marca-letra">
+      <span class="agendar__metade agendar__metade--a" data-desliza="1" data-modo="chega"><span>bur</span></span>
+      <span class="agendar__metade agendar__metade--b" data-desliza="-1" data-modo="chega"><span>ger</span></span>
+    </div>
+  </div>
+  <div class="agendar__bloco">
+    <img class="agendar__mulher" src="/img/fecho.webp" alt="Hambúrguer alto da 55 Burger com cheddar e cebola caramelizada" width="1400" height="1710" loading="lazy" decoding="async">
+    <div class="agendar__cartao">
+      <div class="agendar__chamada">
+        <p class="agendar__logo" data-entra><img class="logo-app logo-55" src="/img/logo.png" alt="55 Burger" width="272" height="400" decoding="async">
+</p>
+        <h2 class="agendar__titulo" data-palavras>Bateu a fome? <span class="marca-letra">Pede aí.</span></h2>
+        <p class="corpo" data-entra>Mande seu pedido pelo WhatsApp ou venha pra 55. A chapa liga às 18h30.</p>
+        <div class="agendar__acoes" data-entra>
+          <a class="botao" href="https://wa.me/5519983093800" data-zap="Olá! Quero fazer um pedido."><span>Pedir no WhatsApp</span><span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+          <a class="fio-link" href="https://cardapio.gplus.com.br/55burgerhamburgueria" target="_blank" rel="noopener">Ver o cardápio</a>
+        </div>
+      </div>
+      <dl class="agendar__dados">
+        <div data-entra><dt>Endereço</dt><dd>Rua Professor Ruy Corte Brilho, 819<br>Chácaras Antonieta, Limeira/SP</dd></div>
+        <div data-entra><dt>Horário</dt><dd>Das 18h30 à meia-noite</dd></div>
+        <div data-entra><dt>Pedidos</dt><dd><a class="fio-link" href="https://wa.me/5519983093800" data-zap="Olá! Quero fazer um pedido.">(19) 98309-3800</a><br><a class="fio-link" href="https://www.instagram.com/55hamburger/" target="_blank" rel="noopener">@55hamburger</a></dd></div>
+      </dl>
+    </div>
+
+    <footer class="rodape">
+      <a class="rodape__marca" href="#inicio" aria-label="55 Burger, voltar ao início"><img class="logo-app logo-55" src="/img/logo.png" alt="55 Burger" width="272" height="400" decoding="async">
+</a>
+      <nav class="rodape__menu" aria-label="Rodapé">
+        <a class="fio-link" href="#cardapio">Cardápio</a>
+        <a class="fio-link" href="#espaco">O espaço</a>
+        <a class="fio-link" href="#duvidas">Horário e endereço</a>
+        <a class="fio-link" href="https://www.instagram.com/55hamburger/" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+      <p class="rodape__legal pequeno">55 Burger · JONATHAN APARECIDO DOS SANTOS · CNPJ 39.613.756/0001-41 · Rua Professor Ruy Corte Brilho, 819, Chácaras Antonieta, Limeira/SP, 13484-507</p>
+      <p class="rodape__legal pequeno">© 2026 55 Burger. Hamburgueria em Limeira.</p>
+    </footer>
+  </div>
+</section>
+
+  </main>
+
+</body>
+</html>
